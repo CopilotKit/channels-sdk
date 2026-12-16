@@ -5,6 +5,7 @@ import { required } from "@/lib/env";
 
 const channel = createChannel({
   name: "scratch",
+  identifyUser: "platform",
   agent: new HttpAgent({ url: required("AGENT_URL") }),
 });
 
