@@ -13,14 +13,21 @@
   "license": "ISC",
   "packageManager": "pnpm@10.33.4",
   "dependencies": {
-    "@ag-ui/client": "^0.0.57",
-    "@copilotkit/channels": "0.2.0",
-    "@copilotkit/runtime": "1.63.0",
+    "@ag-ui/client": "^1.0.5",
+    "@copilotkit/channels": "0.13.0",
+    "@copilotkit/runtime": "1.92.1",
     "dotenv": "^17.4.2"
   },
   "devDependencies": {
     "@types/node": "^26.1.1",
     "tsx": "^4.23.1",
     "typescript": "^7.0.2"
+  },
+  "pnpm": {
+    "overrides": {
+      "cross-spawn@>=7.0.0 <7.1.0": "7.1.2",
+      "proxy-addr@<2.0.8": "2.0.8",
+      "undici@<6.29.1": "6.29.1"
+    }
   }
 }
