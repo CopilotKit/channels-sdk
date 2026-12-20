@@ -86,7 +86,7 @@ The steps below are the same path, done by hand.
 
 ### 1. Configure the connection
 
-[Create a Channel in CopilotKit Intelligence](https://docs.copilotkit.ai/channels) and connect Slack. Keep the Channel **Code** and project-scoped Intelligence API key for the next steps.
+[Create a Channel in CopilotKit Intelligence](https://docs.copilotkit.ai/channels) and connect Slack. Keep the Channel **Code** and project-scoped Platform API key for the next steps.
 
 You need Node.js 22 or later and a long-running Node process or container.
 
