@@ -98,7 +98,7 @@ most likely reason a correct-looking Channel refuses to typecheck.
 Standalone `@copilotkit/channels-ui` / `-slack` / `-teams` / … packages also
 exist and work, but the single umbrella dependency is the documented path.
 
-**A CopilotKit Intelligence API key is required** (free tier available). There is
+**A CopilotKit Platform API key is required** (free tier available). There is
 no standalone or DIY way to run a Channel.
 
 **Reference app:** [OpenTag](https://github.com/CopilotKit/OpenTag) is a
